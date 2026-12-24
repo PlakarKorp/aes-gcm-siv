@@ -15,8 +15,6 @@ import (
 	. "github.com/mmcloughlin/avo/reg"
 )
 
-//go:generate go run . -out ../../ctr_amd64.s
-
 var littleEndian = flag.Bool("le", false, "generate little-endian counter layout")
 
 func main() {
