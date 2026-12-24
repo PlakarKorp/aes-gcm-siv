@@ -15,3 +15,6 @@
 # vendor/
 
 ssa.txt
+
+# Built by `go build` in amd64-asm-gen
+amd64-asm-gen/amd64-asm-gen
